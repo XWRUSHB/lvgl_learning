@@ -1,0 +1,39 @@
+/**
+ * @file lv_100ask_lesson_demos_conf.h
+ * Configuration file for v9.1.0
+ *
+ */
+/*
+ * COPY THIS FILE AS lv_100ask_lesson_demos_conf.h
+ */
+
+/* clang-format off */
+#if 1 /*Set it to "1" to enable the content*/
+
+#ifndef LV_100ASK_LESSON_DEMOS_CONF_H
+#define LV_100ASK_LESSON_DEMOS_CONF_H
+
+
+/*******************
+ * GENERAL SETTING
+ *******************/
+
+/*********************
+ * DEMO USAGE
+ *********************/
+
+/*Show some widget*/
+
+/* Section 1 */
+#define LV_USE_LESSON_DEMO_2_3_1      1     // 基础对象(lv_obj)，"Hello, LVGL!"
+#define LV_USE_LESSON_DEMO_2_4_1      1     // 基础对象的大小(size)
+#define LV_USE_LESSON_DEMO_2_5_1      1     // 基础对象的位置(position)
+#define LV_USE_LESSON_DEMO_2_6_1      1     // 基础对象的盒子模型(border-box)
+#define LV_USE_LESSON_DEMO_2_7_1      1     // 基础对象的样式(styles)
+#define LV_USE_LESSON_DEMO_2_8_1      1     // 基础对象的事件(events)、事件冒泡
+
+
+#endif /*LV_100ASK_LESSON_DEMOS_CONF_H*/
+
+#endif /*End of "Content enable"*/
+
