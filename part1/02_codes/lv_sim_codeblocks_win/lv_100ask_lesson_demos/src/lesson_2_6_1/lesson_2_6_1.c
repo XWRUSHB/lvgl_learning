@@ -46,6 +46,7 @@ void lesson_2_6_1(void)
     lv_obj_align(obj1, LV_ALIGN_CENTER, 0, 0);
     //lv_obj_set_style_border_width(obj1, 10, 0);
     //lv_obj_set_style_outline_width(obj1, 10, 0);
+    //lv_obj_set_style_pad_all(obj1, 0, 0);
 
 #if 0
     lv_obj_t * obj2 = lv_obj_create(lv_screen_active());

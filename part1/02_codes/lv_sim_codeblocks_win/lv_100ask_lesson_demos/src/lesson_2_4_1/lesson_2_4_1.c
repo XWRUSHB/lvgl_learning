@@ -45,9 +45,12 @@ void lesson_2_4_1(void)
     //lv_obj_set_width(obj, 300);
     //lv_obj_set_height(obj, 500);
     //lv_obj_set_size(obj,300, 300);
+    //lv_obj_update_layout(obj);
 
     //LV_LOG_USER("w:%d\n", lv_obj_get_width(obj));
     //LV_LOG_USER("h:%d\n", lv_obj_get_height(obj));
+    //LV_LOG_USER("content_w:%d", lv_obj_get_content_width(obj));
+    //LV_LOG_USER("content_h:%d", lv_obj_get_content_height(obj));
 }
 
 

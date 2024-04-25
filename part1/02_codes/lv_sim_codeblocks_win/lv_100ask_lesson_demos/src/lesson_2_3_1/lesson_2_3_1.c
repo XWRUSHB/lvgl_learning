@@ -56,9 +56,11 @@ void lesson_2_3_1(void)
     //obj = lv_obj_create(lv_screen_active());
     //lv_obj_set_size(obj, LV_PCT(30), LV_PCT(30));
     //lv_obj_align(obj, LV_ALIGN_CENTER, 0, 0);
+    
     obj = lv_obj_create(lv_layer_top());
     lv_obj_set_size(obj, LV_PCT(35), LV_PCT(25));
     lv_obj_align(obj, LV_ALIGN_CENTER, 0, 0);
+
     obj = lv_obj_create(lv_layer_sys());
     lv_obj_set_size(obj, LV_PCT(30), LV_PCT(20));
     lv_obj_align(obj, LV_ALIGN_CENTER, 0, 0);
