@@ -2,12 +2,12 @@
 <CodeBlocks_project_file>
 	<FileVersion major="1" minor="6" />
 	<Project>
-		<Option title="LittlevGL" />
+		<Option title="lvgl_100ask_course" />
 		<Option pch_mode="2" />
 		<Option compiler="gcc" />
 		<Build>
 			<Target title="Debug">
-				<Option output="bin/Debug/LittlevGL" prefix_auto="1" extension_auto="1" />
+				<Option output="bin/Debug/lvgl_100ask_course" prefix_auto="1" extension_auto="1" />
 				<Option object_output="obj/Debug/" />
 				<Option type="0" />
 				<Option compiler="gcc" />
@@ -27,7 +27,7 @@
 				</Linker>
 			</Target>
 			<Target title="Release">
-				<Option output="bin/Release/LittlevGL" prefix_auto="1" extension_auto="1" />
+				<Option output="bin/Release/lvgl_100ask_course" prefix_auto="1" extension_auto="1" />
 				<Option object_output="obj/Release/" />
 				<Option type="1" />
 				<Option compiler="gcc" />
@@ -75,6 +75,10 @@
 			<Option compilerVar="CC" />
 		</Unit>
 		<Unit filename="lv_100ask_lesson_demos/src/lesson_2_8_1/lesson_2_8_1.h" />
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_2_9_1/lesson_2_9_1.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_2_9_1/lesson_2_9_1.h" />
 		<Unit filename="lv_100ask_lesson_demos/src/lv_100ask_lesson_demos.h" />
 		<Unit filename="lv_100ask_lesson_demos_conf.h" />
 		<Unit filename="lv_conf.h" />

@@ -56,8 +56,13 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //char * demo_str[] = {"widgets"};
     //lv_demos_create(demo_str, strlen((char * )demo_str));
 
-    lesson_2_3_1();         // ��������(lv_obj)��"Hello, LVGL!"
-
+    lesson_2_3_1();         // 基础对象(lv_obj)，"Hello, LVGL
+    //lesson_2_4_1();         // 基础对象的大小(size)
+    //lesson_2_5_1();         // 基础对象的位置(position)
+    //lesson_2_6_1();         // 基础对象的盒子模型(border-box)
+    //lesson_2_7_1();         // 基础对象的样式(styles)
+    //lesson_2_8_1();         // 基础对象的事件(events)、事件冒泡
+    //lesson_2_9_1();         // // LVGL的定时器(lv_timer)-入门
 
     while(1) {
         /* Periodically call the lv_task handler.

@@ -25,12 +25,13 @@
 /*Show some widget*/
 
 /* Section 1 */
-#define LV_USE_LESSON_DEMO_2_3_1      0     // 基础对象(lv_obj)，"Hello, LVGL!"
-#define LV_USE_LESSON_DEMO_2_4_1      0     // 基础对象的大小(size)
-#define LV_USE_LESSON_DEMO_2_5_1      0     // 基础对象的位置(position)
-#define LV_USE_LESSON_DEMO_2_6_1      0     // 基础对象的盒子模型(border-box)
-#define LV_USE_LESSON_DEMO_2_7_1      0     // 基础对象的样式(styles)
-#define LV_USE_LESSON_DEMO_2_8_1      0     // 基础对象的事件(events)、事件冒泡
+#define LV_USE_LESSON_DEMO_2_3_1      1     // 基础对象(lv_obj)，"Hello, LVGL!"
+#define LV_USE_LESSON_DEMO_2_4_1      1     // 基础对象的大小(size)
+#define LV_USE_LESSON_DEMO_2_5_1      1     // 基础对象的位置(position)
+#define LV_USE_LESSON_DEMO_2_6_1      1     // 基础对象的盒子模型(border-box)
+#define LV_USE_LESSON_DEMO_2_7_1      1     // 基础对象的样式(styles)
+#define LV_USE_LESSON_DEMO_2_8_1      1     // 基础对象的事件(events)、事件冒泡
+#define LV_USE_LESSON_DEMO_2_9_1      1     // LVGL的定时器(lv_timer)-入门
 
 
 #endif /*LV_100ASK_LESSON_DEMOS_CONF_H*/
