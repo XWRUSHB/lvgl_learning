@@ -31,7 +31,7 @@
 #define LV_USE_LESSON_DEMO_2_6_1      1     // 基础对象的盒子模型(border-box)
 #define LV_USE_LESSON_DEMO_2_7_1      1     // 基础对象的样式(styles)
 #define LV_USE_LESSON_DEMO_2_9_1      1     // LVGL的定时器(lv_timer)-入门
-
+#define LV_USE_LESSON_DEMO_3_1_1      1     // 标签控件(lv_label)的用法
 
 #endif /*LV_100ASK_LESSON_DEMOS_CONF_H*/
 
