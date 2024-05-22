@@ -144,7 +144,20 @@ void lesson_3_2_1(void)
 
         lv_obj_add_event_cb(btn, btn_3_2_3_event_handler, LV_EVENT_ALL, NULL);
     }
+#elif 0   // 3-2-6
+    lv_obj_t *btn;
+    lv_obj_t *label;
+    
+    btn = lv_button_create(lv_screen_active());
+    lv_obj_set_size(btn, 100, 100); // 100/2 = 50
+    lv_obj_center(btn);
 
+    lv_obj_set_style_radius(btn, 20, LV_PART_MAIN); // 设置为50就会变成一个圆
+
+    label = lv_label_create(btn);
+    lv_obj_set_style_text_font(label, &lv_font_montserrat_40, LV_PART_MAIN);
+    lv_label_set_text(label, LV_SYMBOL_BLUETOOTH);
+    lv_obj_center(label);
 #endif
 
 }
