@@ -86,6 +86,10 @@
 		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_1_1/lv_font_source_han_sans_bold_28.c">
 			<Option compilerVar="CC" />
 		</Unit>
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_2_1/lesson_3_2_1.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_2_1/lesson_3_2_1.h" />
 		<Unit filename="lv_100ask_lesson_demos/src/lv_100ask_lesson_demos.h" />
 		<Unit filename="lv_100ask_lesson_demos_conf.h" />
 		<Unit filename="lv_conf.h" />
