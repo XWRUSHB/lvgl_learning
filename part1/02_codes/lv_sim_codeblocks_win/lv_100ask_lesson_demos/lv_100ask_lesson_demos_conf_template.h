@@ -34,6 +34,7 @@
 #define LV_USE_LESSON_DEMO_2_9_1      1     // LVGL的定时器(lv_timer)-入门
 #define LV_USE_LESSON_DEMO_3_1_1      1     // 标签控件(lv_label)的用法
 #define LV_USE_LESSON_DEMO_3_2_1      1     // 按钮控件(lv_button)的用法
+#define LV_USE_LESSON_DEMO_3_3_1      1     // 进度条控件(lv_bar)的用法
 
 
 #endif /*LV_100ASK_LESSON_DEMOS_CONF_H*/
