@@ -52,10 +52,14 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     LV_LOG_USER("LVGL initialization completed!");
 
     /*Run the demo*/
+    // 下面这三行是运行一个demo，第一行和后面两行的效果是一样的，只能同时去掉第一行或者后面两行其中之一的注释
+    // 后续学习的时候要确保下面这三行都被注释掉
     //lv_demo_widgets();
     char * demo_str[] = {"widgets"};
     lv_demos_create(demo_str, strlen((char * )demo_str));
 
+    /* 课程示例代码，一般同时只运行一个
+       运行前，请将上面的三行代码都注释掉 */
     //lesson_2_3_1();         // 基础对象(lv_obj)，"Hello, LVGL
     //lesson_2_4_1();         // 基础对象的大小(size)
     //lesson_2_5_1();         // 基础对象的位置(position)
