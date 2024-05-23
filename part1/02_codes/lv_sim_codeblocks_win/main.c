@@ -39,6 +39,7 @@ static const wchar_t * title = L"LVGL port Windows CodeBlocks.      https://lvgl
 /**********************
  *   GLOBAL FUNCTIONS
  **********************/
+
 int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLine, int nCmdShow)
 {
     /*Initialize LVGL*/
@@ -70,6 +71,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_3_1_1();         // 标签控件(lv_label)的用法
     //lesson_3_2_1();         // 按钮控件(lv_button)的用法
     //lesson_3_3_1();         // 进度条控件(lv_bar)的用法
+    //lesson_3_4_1();         // 滑动条控件(lv_slider)的用法
 
     while(1) {
         /* Periodically call the lv_task handler.
