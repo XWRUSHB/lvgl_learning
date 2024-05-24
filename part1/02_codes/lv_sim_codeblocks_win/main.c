@@ -72,6 +72,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_3_2_1();         // 按钮控件(lv_button)的用法
     //lesson_3_3_1();         // 进度条控件(lv_bar)的用法
     //lesson_3_4_1();         // 滑动条控件(lv_slider)的用法
+    //lesson_3_5_1();         // 圆弧控件(lv_arc)的用法
 
     while(1) {
         /* Periodically call the lv_task handler.
