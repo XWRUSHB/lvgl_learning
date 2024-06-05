@@ -40,6 +40,7 @@
 #define LV_USE_LESSON_DEMO_3_6_1      1     // 环形加载器控件(lv_spinner)的用法
 #define LV_USE_LESSON_DEMO_3_7_1      1     // 矩阵按钮控件(lv_btnmatrix)的用法
 #define LV_USE_LESSON_DEMO_3_8_1      1     // 列表控件(lv_list)的用法
+#define LV_USE_LESSON_DEMO_3_9_1      1     // 开关控件(lv_switch)的用法
 
 
 #endif /*LV_100ASK_LESSON_DEMOS_CONF_H*/
