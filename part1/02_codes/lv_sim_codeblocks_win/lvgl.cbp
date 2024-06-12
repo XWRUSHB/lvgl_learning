@@ -49,6 +49,7 @@
 			<Add option="-Wall" />
 			<Add directory="." />
 		</Compiler>
+		<Unit filename="favicon_100ask.ico" />
 		<Unit filename="lv_100ask_lesson_demos/lv_100ask_lesson_demos.h" />
 		<Unit filename="lv_100ask_lesson_demos/lv_100ask_lesson_demos_conf_template.h" />
 		<Unit filename="lv_100ask_lesson_demos/src/lesson_2_3_1/lesson_2_3_1.c">
@@ -2258,6 +2259,9 @@
 		<Unit filename="lvgl/src/widgets/win/lv_win.h" />
 		<Unit filename="main.c">
 			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="resources.rc">
+			<Option compilerVar="WINDRES" />
 		</Unit>
 		<Extensions>
 			<code_completion>
