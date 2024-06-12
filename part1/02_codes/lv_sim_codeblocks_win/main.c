@@ -30,7 +30,8 @@
 /**********************
  *  STATIC VARIABLES
  **********************/
-static const wchar_t * title = L"LVGL port Windows CodeBlocks.      https://lvgl.io | https://docs.lvgl.io";
+//static const wchar_t * title = L"LVGL port Windows CodeBlocks.      https://lvgl.io | https://docs.lvgl.io";
+static const wchar_t * title = L"百问网LVGL课程案例  © Copyright 2024, Shenzhen Baiwenwang Technology Co., Ltd.   https://www.100ask.net | https://lvgl.100ask.net";
 
 /**********************
  *      MACROS
