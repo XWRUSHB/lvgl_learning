@@ -42,6 +42,7 @@
 #define LV_USE_LESSON_DEMO_3_8_1      1     // 列表控件(lv_list)的用法
 #define LV_USE_LESSON_DEMO_3_9_1      1     // 开关控件(lv_switch)的用法
 #define LV_USE_LESSON_DEMO_3_10_1     1     // 复选框控件(lv_checkbox)的用法
+#define LV_USE_LESSON_DEMO_3_11_1     1     // 线条控件(lv_line)的用法
 
 
 #endif /*LV_100ASK_LESSON_DEMOS_CONF_H*/

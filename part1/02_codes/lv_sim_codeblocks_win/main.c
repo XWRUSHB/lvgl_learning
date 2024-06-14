@@ -40,7 +40,6 @@ static const wchar_t * title = L"百问网LVGL课程案例  © Copyright 2024, S
 /**********************
  *   GLOBAL FUNCTIONS
  **********************/
-
 int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLine, int nCmdShow)
 {
     /*Initialize LVGL*/
@@ -79,6 +78,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_3_8_1();         // 列表控件(lv_list)的用法
     //lesson_3_9_1();         // 开关控件(lv_switch)的用法
     //lesson_3_10_1();        // 复选框控件(lv_checkbox)的用法
+    //lesson_3_11_1();        // 线条控件(lv_line)的用法
 
     while(1) {
         /* Periodically call the lv_task handler.
@@ -88,3 +88,4 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     }
     return 0;
 }
+
