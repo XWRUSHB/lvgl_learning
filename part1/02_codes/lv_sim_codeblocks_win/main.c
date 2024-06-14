@@ -79,6 +79,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_3_9_1();         // 开关控件(lv_switch)的用法
     //lesson_3_10_1();        // 复选框控件(lv_checkbox)的用法
     //lesson_3_11_1();        // 线条控件(lv_line)的用法
+    //lesson_3_12_1();        // LED控件(lv_led)的用法
 
     while(1) {
         /* Periodically call the lv_task handler.
