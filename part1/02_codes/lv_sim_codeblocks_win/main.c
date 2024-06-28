@@ -12,6 +12,7 @@
 
 #include "lvgl/lvgl.h"
 #include "lvgl/demos/lv_demos.h"
+#include "lvgl/examples/lv_examples.h"
 
 #include "lv_100ask_lesson_demos/lv_100ask_lesson_demos.h"
 
@@ -80,6 +81,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_3_10_1();        // 复选框控件(lv_checkbox)的用法
     //lesson_3_11_1();        // 线条控件(lv_line)的用法
     //lesson_3_12_1();        // LED控件(lv_led)的用法
+    //lesson_3_13_1();        // 下拉列表控件(lv_dropdown)的用法
 
     while(1) {
         /* Periodically call the lv_task handler.
