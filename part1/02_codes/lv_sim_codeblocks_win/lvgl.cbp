@@ -96,6 +96,14 @@
 			<Option compilerVar="CC" />
 		</Unit>
 		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_13_1/lesson_3_13_1.h" />
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_14_1/lesson_3_14_1.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_14_1/lesson_3_14_1.h" />
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_15_1/lesson_3_15_1.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_15_1/lesson_3_15_1.h" />
 		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_1_1/lesson_3_1_1.c">
 			<Option compilerVar="CC" />
 		</Unit>

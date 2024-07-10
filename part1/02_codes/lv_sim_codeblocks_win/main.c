@@ -54,7 +54,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     LV_LOG_USER("LVGL initialization completed!");
 
     /*Run the demo*/
-    // 下面这三行是运行一个demo，第一行和后面两行的效果是一样的，只能同时去掉第一行或者后面两行其中之一的注释
+    // 下面这三行是运行一个demo，第一行和后面两行的效果是一样的，只能同时去掉第一行或者后面两行，两者之一的注释
     // 后续学习的时候要确保下面这三行都被注释掉
     //lv_demo_widgets();
     char * demo_str[] = {"widgets"};
@@ -82,6 +82,8 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_3_11_1();        // 线条控件(lv_line)的用法
     //lesson_3_12_1();        // LED控件(lv_led)的用法
     //lesson_3_13_1();        // 下拉列表控件(lv_dropdown)的用法
+    //lesson_3_14_1();        // 滚轮控件(lv_roller)的用法
+    //lesson_3_15_1();        // 消息框控件lv_msgbox的用法
 
     while(1) {
         /* Periodically call the lv_task handler.

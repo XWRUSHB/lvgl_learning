@@ -50,6 +50,8 @@ extern "C" {
 #include "src/lesson_3_11_1/lesson_3_11_1.h"
 #include "src/lesson_3_12_1/lesson_3_12_1.h"
 #include "src/lesson_3_13_1/lesson_3_13_1.h"
+#include "src/lesson_3_14_1/lesson_3_14_1.h"
+#include "src/lesson_3_15_1/lesson_3_15_1.h"
 
 
 /*********************

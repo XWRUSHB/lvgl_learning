@@ -45,6 +45,8 @@
 #define LV_USE_LESSON_DEMO_3_11_1     1     // 线条控件(lv_line)的用法
 #define LV_USE_LESSON_DEMO_3_12_1     1     // LED控件(lv_led)的用法
 #define LV_USE_LESSON_DEMO_3_13_1     1     // 下拉列表控件(lv_dropdown)的用法
+#define LV_USE_LESSON_DEMO_3_14_1     1     // 滚轮控件(lv_roller)的用法
+#define LV_USE_LESSON_DEMO_3_15_1     1     // 消息框控件lv_msgbox的用法
 
 
 #endif /*LV_100ASK_LESSON_DEMOS_CONF_H*/
