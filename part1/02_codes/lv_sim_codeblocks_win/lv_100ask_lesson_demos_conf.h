@@ -47,6 +47,10 @@
 #define LV_USE_LESSON_DEMO_3_13_1     1     // 下拉列表控件(lv_dropdown)的用法
 #define LV_USE_LESSON_DEMO_3_14_1     1     // 滚轮控件(lv_roller)的用法
 #define LV_USE_LESSON_DEMO_3_15_1     1     // 消息框控件lv_msgbox的用法
+#define LV_USE_LESSON_DEMO_3_16_1     1     // 富文本控件(lv_span)的用法
+#define LV_USE_LESSON_DEMO_3_17_1     1     // 文本框控件(lv_textarea)的用法
+#define LV_USE_LESSON_DEMO_3_18_1     1     // 键盘控件(lv_keyboard)的用法
+#define LV_USE_LESSON_DEMO_3_19_1     1     // 微调框控件(lv_spinbox)的用法
 
 
 #endif /*LV_100ASK_LESSON_DEMOS_CONF_H*/

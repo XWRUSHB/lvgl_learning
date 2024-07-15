@@ -47,7 +47,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     lv_init();
 
     /*Initialize the HAL for LVGL*/
-    lv_display_t * display = lv_windows_create_display(title, 800, 480, 100, FALSE, FALSE);
+    lv_display_t * display = lv_windows_create_display(title, 1024, 600, 100, FALSE, FALSE);
     lv_windows_acquire_pointer_indev(display);
 
     /*Output prompt information to the console, you can also use printf() to print directly*/
@@ -84,6 +84,9 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_3_13_1();        // 下拉列表控件(lv_dropdown)的用法
     //lesson_3_14_1();        // 滚轮控件(lv_roller)的用法
     //lesson_3_15_1();        // 消息框控件lv_msgbox的用法
+    //lesson_3_16_1();        // 富文本控件(lv_span)的用法
+    //lesson_3_17_1();        // 文本框控件(lv_textarea)的用法
+    //lesson_3_18_1();        // 键盘控件(lv_keyboard)的用法
 
     while(1) {
         /* Periodically call the lv_task handler.
