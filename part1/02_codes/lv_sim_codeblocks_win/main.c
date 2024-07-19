@@ -87,6 +87,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_3_16_1();        // 富文本控件(lv_span)的用法
     //lesson_3_17_1();        // 文本框控件(lv_textarea)的用法
     //lesson_3_18_1();        // 键盘控件(lv_keyboard)的用法
+    //lesson_3_19_1();        // 微调框控件(lv_spinbox)的用法
 
     while(1) {
         /* Periodically call the lv_task handler.
