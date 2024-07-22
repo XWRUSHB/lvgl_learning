@@ -308,6 +308,7 @@ static void table_update_timer_3_20_4(lv_timer_t * timer)
 ///////////
 static void change_event_cb_3_20_5(lv_event_t * e)
 {
+#if 1
     lv_obj_t * table = lv_event_get_target(e);
     lv_obj_t * ta = lv_event_get_user_data(e);
     
@@ -316,7 +317,29 @@ static void change_event_cb_3_20_5(lv_event_t * e)
     if(chk) lv_table_clear_cell_ctrl(table, g_row_3_20_5, g_col_3_20_5, LV_TABLE_CELL_CTRL_CUSTOM_1);
     else lv_table_add_cell_ctrl(table, g_row_3_20_5, g_col_3_20_5, LV_TABLE_CELL_CTRL_CUSTOM_1);
 
-    lv_textarea_set_text(ta, lv_table_get_cell_value(table, g_row_3_20_5, g_col_3_20_5));
+#else 
+    // 上面的代码有逻辑问题，这里的代码是优化参考
+    static uint32_t last_row = 0;
+    static uint32_t last_col = 0;
+
+    lv_obj_t * table = lv_event_get_target(e);
+    lv_obj_t * ta = lv_event_get_user_data(e);
+    
+    lv_table_get_selected_cell(table, &g_row_3_20_5, &g_col_3_20_5);
+    if(g_row_3_20_5 == last_row && g_col_3_20_5 == last_col) return;
+
+    bool chk = lv_table_has_cell_ctrl(table, g_row_3_20_5, g_col_3_20_5, LV_TABLE_CELL_CTRL_CUSTOM_1);
+    if(chk) lv_table_clear_cell_ctrl(table, g_row_3_20_5, g_col_3_20_5, LV_TABLE_CELL_CTRL_CUSTOM_1);
+    else lv_table_add_cell_ctrl(table, g_row_3_20_5, g_col_3_20_5, LV_TABLE_CELL_CTRL_CUSTOM_1);
+
+    lv_table_clear_cell_ctrl(table, last_row, last_col, LV_TABLE_CELL_CTRL_CUSTOM_1);
+
+    last_row = g_row_3_20_5;
+    last_col = g_col_3_20_5;
+#endif
+
+    // 此行在 3_20_6 课程中才需要用到，其他情况需要注释掉
+    //lv_textarea_set_text(ta, lv_table_get_cell_value(table, g_row_3_20_5, g_col_3_20_5));
 }
 
 static void table_draw_event_cb_3_20_5(lv_event_t * e)
