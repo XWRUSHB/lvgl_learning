@@ -52,6 +52,7 @@
 #define LV_USE_LESSON_DEMO_3_18_1     1     // 键盘控件(lv_keyboard)的用法
 #define LV_USE_LESSON_DEMO_3_19_1     1     // 微调框控件(lv_spinbox)的用法
 #define LV_USE_LESSON_DEMO_3_20_1     1     // 表格控件(lv_table)的用法
+#define LV_USE_LESSON_DEMO_3_21_1     1     // 标尺控件lv_scale的用法
 
 
 #endif /*LV_100ASK_LESSON_DEMOS_CONF_H*/
