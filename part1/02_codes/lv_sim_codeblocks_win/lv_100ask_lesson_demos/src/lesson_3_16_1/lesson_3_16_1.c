@@ -83,17 +83,22 @@ void lesson_3_16_1(void)
     span = lv_spangroup_new_span(spans);
     lv_span_set_text(span, "111111111111");
     //lv_obj_set_style_text_color(spans, lv_palette_main(LV_PALETTE_RED), 0);
-    lv_style_set_text_color(&span->style, lv_palette_main(LV_PALETTE_RED));
+    ////lv_style_set_text_color(&span->style, lv_palette_main(LV_PALETTE_RED));  // 新版本以抛弃这种用法
+    lv_style_set_text_color(lv_span_get_style(span), lv_palette_main(LV_PALETTE_RED)); // 后面的新版本使用这个接口获取，而不是上面那行代码直接操作
 
     span = lv_spangroup_new_span(spans);
     lv_span_set_text(span, "222222222222222222");
-    lv_style_set_text_font(&span->style, &lv_font_montserrat_30);
+    ////lv_style_set_text_font(&span->style, &lv_font_montserrat_30);
+    ////lv_style_set_text_font(&span->style, &lv_font_montserrat_30);
+    //lv_style_set_text_font(lv_span_get_style(span), &lv_font_montserrat_30);
+    lv_style_set_text_font(lv_span_get_style(span), &lv_font_montserrat_30);
 
     span = lv_spangroup_new_span(spans);
     lv_span_set_text(span, "33333333fdfdsfsdfsdfsdfsdfsdfffffffffsdfsdfsdfsdfdsfsdfsdfsddfsfsd33333");
 
     span = lv_spangroup_get_child(spans, -1);
-    lv_style_set_text_font(&span->style, &lv_font_montserrat_20);
+    ////lv_style_set_text_font(&span->style, &lv_font_montserrat_20);
+    lv_style_set_text_font(lv_span_get_style(span), &lv_font_montserrat_20);
 
     LV_LOG_USER("span_count: %d", lv_spangroup_get_span_count(spans));
 
@@ -120,17 +125,21 @@ void lesson_3_16_1(void)
     span = lv_spangroup_new_span(spans);
     lv_span_set_text(span, "111111111111");
     //lv_obj_set_style_text_color(spans, lv_palette_main(LV_PALETTE_RED), 0);
-    lv_style_set_text_color(&span->style, lv_palette_main(LV_PALETTE_RED));
+    ////lv_style_set_text_color(&span->style, lv_palette_main(LV_PALETTE_RED));  // 新版本以抛弃这种用法
+    lv_style_set_text_color(lv_span_get_style(span), lv_palette_main(LV_PALETTE_RED)); // 后面的新版本使用这个接口获取，而不是上面那行代码直接操作
+
 
     span = lv_spangroup_new_span(spans);
     lv_span_set_text(span, "222222222222222222");
-    lv_style_set_text_font(&span->style, &lv_font_montserrat_30);
+    ////lv_style_set_text_font(&span->style, &lv_font_montserrat_30);
+    lv_style_set_text_font(lv_span_get_style(span), &lv_font_montserrat_30);
 
     span = lv_spangroup_new_span(spans);
     lv_span_set_text(span, "33333333fdfdsfsdfsdfsdfsdfsdfffffffffsdfsdfsdfsdfdsfsdfsdfsddfsfsd33333");
 
     span = lv_spangroup_get_child(spans, -1);
-    lv_style_set_text_font(&span->style, &lv_font_montserrat_20);
+    ////lv_style_set_text_font(&span->style, &lv_font_montserrat_20);
+    lv_style_set_text_font(lv_span_get_style(span), &lv_font_montserrat_20);
 
     LV_LOG_USER("span_count: %d", lv_spangroup_get_span_count(spans));
 

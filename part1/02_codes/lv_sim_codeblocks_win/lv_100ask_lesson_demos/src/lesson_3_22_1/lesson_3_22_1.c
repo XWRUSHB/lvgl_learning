@@ -251,7 +251,9 @@ void lesson_3_22_1(void)
 static void my_timer_3_22_1(lv_timer_t * timer)
 {
   /*Use the user_data*/
-  lv_obj_t * chart = timer->user_data;
+
+  //lv_obj_t *chart = (lv_obj_t *)timer->user_data;
+  lv_obj_t *chart = (lv_obj_t *)lv_timer_get_user_data(timer); // 后续的新版本使用这种写法
 
   lv_chart_set_next_value(chart, ser1, lv_rand(10, 50));
 }

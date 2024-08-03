@@ -160,8 +160,8 @@ static void my_lv_keyboard_def_event_cb_3_18_2(lv_event_t * e)
         lv_result_t res = lv_obj_send_event(obj, LV_EVENT_CANCEL, NULL);
         if(res != LV_RESULT_OK) return;
 
-        if(keyboard->ta) {
-            res = lv_obj_send_event(keyboard->ta, LV_EVENT_CANCEL, NULL);
+        if(lv_keyboard_get_textarea(obj)) {
+            res = lv_obj_send_event(lv_keyboard_get_textarea(obj), LV_EVENT_CANCEL, NULL);
             if(res != LV_RESULT_OK) return;
         }
         return;
@@ -170,55 +170,55 @@ static void my_lv_keyboard_def_event_cb_3_18_2(lv_event_t * e)
         lv_result_t res = lv_obj_send_event(obj, LV_EVENT_READY, NULL);
         if(res != LV_RESULT_OK) return;
 
-        if(keyboard->ta) {
-            res = lv_obj_send_event(keyboard->ta, LV_EVENT_READY, NULL);
+        if(lv_keyboard_get_textarea(obj)) {
+            res = lv_obj_send_event(lv_keyboard_get_textarea(obj), LV_EVENT_READY, NULL);
             if(res != LV_RESULT_OK) return;
         }
         return;
     }
 
     /*Add the characters to the text area if set*/
-    if(keyboard->ta == NULL) return;
+    if(lv_keyboard_get_textarea(obj) == NULL) return;
 
     if(lv_strcmp(txt, "Enter") == 0 || lv_strcmp(txt, LV_SYMBOL_NEW_LINE) == 0) {
-        lv_textarea_add_char(keyboard->ta, '\n');
-        if(lv_textarea_get_one_line(keyboard->ta)) {
-            lv_result_t res = lv_obj_send_event(keyboard->ta, LV_EVENT_READY, NULL);
+        lv_textarea_add_char(lv_keyboard_get_textarea(obj), '\n');
+        if(lv_textarea_get_one_line(lv_keyboard_get_textarea(obj))) {
+            lv_result_t res = lv_obj_send_event(lv_keyboard_get_textarea(obj), LV_EVENT_READY, NULL);
             if(res != LV_RESULT_OK) return;
         }
     }
     else if(lv_strcmp(txt, LV_SYMBOL_LEFT) == 0) {
-        lv_textarea_cursor_left(keyboard->ta);
+        lv_textarea_cursor_left(lv_keyboard_get_textarea(obj));
     }
     else if(lv_strcmp(txt, LV_SYMBOL_RIGHT) == 0) {
-        lv_textarea_cursor_right(keyboard->ta);
+        lv_textarea_cursor_right(lv_keyboard_get_textarea(obj));
     }
     else if(lv_strcmp(txt, LV_SYMBOL_BACKSPACE) == 0) {
-        lv_textarea_delete_char(keyboard->ta);
+        lv_textarea_delete_char(lv_keyboard_get_textarea(obj));
     }
     else if(lv_strcmp(txt, "+/-") == 0) {
-        uint32_t cur        = lv_textarea_get_cursor_pos(keyboard->ta);
-        const char * ta_txt = lv_textarea_get_text(keyboard->ta);
+        uint32_t cur        = lv_textarea_get_cursor_pos(lv_keyboard_get_textarea(obj));
+        const char * ta_txt = lv_textarea_get_text(lv_keyboard_get_textarea(obj));
         if(ta_txt[0] == '-') {
-            lv_textarea_set_cursor_pos(keyboard->ta, 1);
-            lv_textarea_delete_char(keyboard->ta);
-            lv_textarea_add_char(keyboard->ta, '+');
-            lv_textarea_set_cursor_pos(keyboard->ta, cur);
+            lv_textarea_set_cursor_pos(lv_keyboard_get_textarea(obj), 1);
+            lv_textarea_delete_char(lv_keyboard_get_textarea(obj));
+            lv_textarea_add_char(lv_keyboard_get_textarea(obj), '+');
+            lv_textarea_set_cursor_pos(lv_keyboard_get_textarea(obj), cur);
         }
         else if(ta_txt[0] == '+') {
-            lv_textarea_set_cursor_pos(keyboard->ta, 1);
-            lv_textarea_delete_char(keyboard->ta);
-            lv_textarea_add_char(keyboard->ta, '-');
-            lv_textarea_set_cursor_pos(keyboard->ta, cur);
+            lv_textarea_set_cursor_pos(lv_keyboard_get_textarea(obj), 1);
+            lv_textarea_delete_char(lv_keyboard_get_textarea(obj));
+            lv_textarea_add_char(lv_keyboard_get_textarea(obj), '-');
+            lv_textarea_set_cursor_pos(lv_keyboard_get_textarea(obj), cur);
         }
         else {
-            lv_textarea_set_cursor_pos(keyboard->ta, 0);
-            lv_textarea_add_char(keyboard->ta, '-');
-            lv_textarea_set_cursor_pos(keyboard->ta, cur + 1);
+            lv_textarea_set_cursor_pos(lv_keyboard_get_textarea(obj), 0);
+            lv_textarea_add_char(lv_keyboard_get_textarea(obj), '-');
+            lv_textarea_set_cursor_pos(lv_keyboard_get_textarea(obj), cur + 1);
         }
     }
     else {
-        lv_textarea_add_text(keyboard->ta, txt);
+        lv_textarea_add_text(lv_keyboard_get_textarea(obj), txt);
     }
 }
 
@@ -255,8 +255,8 @@ static void my_lv_keyboard_def_event_cb_3_18_3(lv_event_t * e)
             lv_result_t res = lv_obj_send_event(obj, LV_EVENT_CANCEL, NULL);
             if(res != LV_RESULT_OK) return;
 
-            if(keyboard->ta) {
-                res = lv_obj_send_event(keyboard->ta, LV_EVENT_CANCEL, NULL);
+            if(lv_keyboard_get_textarea(obj)) {
+                res = lv_obj_send_event(lv_keyboard_get_textarea(obj), LV_EVENT_CANCEL, NULL);
                 if(res != LV_RESULT_OK) return;
             }
             return;
@@ -265,61 +265,61 @@ static void my_lv_keyboard_def_event_cb_3_18_3(lv_event_t * e)
             lv_result_t res = lv_obj_send_event(obj, LV_EVENT_READY, NULL);
             if(res != LV_RESULT_OK) return;
 
-            if(keyboard->ta) {
-                res = lv_obj_send_event(keyboard->ta, LV_EVENT_READY, NULL);
+            if(lv_keyboard_get_textarea(obj)) {
+                res = lv_obj_send_event(lv_keyboard_get_textarea(obj), LV_EVENT_READY, NULL);
                 if(res != LV_RESULT_OK) return;
             }
             return;
         }
 
         /*Add the characters to the text area if set*/
-        if(keyboard->ta == NULL) return;
+        if(lv_keyboard_get_textarea(obj) == NULL) return;
 
         if(lv_strcmp(txt, "Enter") == 0 || lv_strcmp(txt, LV_SYMBOL_NEW_LINE) == 0) {
-            lv_textarea_add_char(keyboard->ta, '\n');
-            if(lv_textarea_get_one_line(keyboard->ta)) {
-                lv_result_t res = lv_obj_send_event(keyboard->ta, LV_EVENT_READY, NULL);
+            lv_textarea_add_char(lv_keyboard_get_textarea(obj), '\n');
+            if(lv_textarea_get_one_line(lv_keyboard_get_textarea(obj))) {
+                lv_result_t res = lv_obj_send_event(lv_keyboard_get_textarea(obj), LV_EVENT_READY, NULL);
                 if(res != LV_RESULT_OK) return;
             }
         }
         else if(lv_strcmp(txt, LV_SYMBOL_LEFT) == 0) {
-            lv_textarea_cursor_left(keyboard->ta);
+            lv_textarea_cursor_left(lv_keyboard_get_textarea(obj));
         }
         else if(lv_strcmp(txt, LV_SYMBOL_RIGHT) == 0) {
-            lv_textarea_cursor_right(keyboard->ta);
+            lv_textarea_cursor_right(lv_keyboard_get_textarea(obj));
         }
         else if(lv_strcmp(txt, LV_SYMBOL_BACKSPACE) == 0) {
-            lv_textarea_delete_char(keyboard->ta);
+            lv_textarea_delete_char(lv_keyboard_get_textarea(obj));
         }
         else if(lv_strcmp(txt, "+/-") == 0) {
-            uint32_t cur        = lv_textarea_get_cursor_pos(keyboard->ta);
-            const char * ta_txt = lv_textarea_get_text(keyboard->ta);
+            uint32_t cur        = lv_textarea_get_cursor_pos(lv_keyboard_get_textarea(obj));
+            const char * ta_txt = lv_textarea_get_text(lv_keyboard_get_textarea(obj));
             if(ta_txt[0] == '-') {
-                lv_textarea_set_cursor_pos(keyboard->ta, 1);
-                lv_textarea_delete_char(keyboard->ta);
-                lv_textarea_add_char(keyboard->ta, '+');
-                lv_textarea_set_cursor_pos(keyboard->ta, cur);
+                lv_textarea_set_cursor_pos(lv_keyboard_get_textarea(obj), 1);
+                lv_textarea_delete_char(lv_keyboard_get_textarea(obj));
+                lv_textarea_add_char(lv_keyboard_get_textarea(obj), '+');
+                lv_textarea_set_cursor_pos(lv_keyboard_get_textarea(obj), cur);
             }
             else if(ta_txt[0] == '+') {
-                lv_textarea_set_cursor_pos(keyboard->ta, 1);
-                lv_textarea_delete_char(keyboard->ta);
-                lv_textarea_add_char(keyboard->ta, '-');
-                lv_textarea_set_cursor_pos(keyboard->ta, cur);
+                lv_textarea_set_cursor_pos(lv_keyboard_get_textarea(obj), 1);
+                lv_textarea_delete_char(lv_keyboard_get_textarea(obj));
+                lv_textarea_add_char(lv_keyboard_get_textarea(obj), '-');
+                lv_textarea_set_cursor_pos(lv_keyboard_get_textarea(obj), cur);
             }
             else {
-                lv_textarea_set_cursor_pos(keyboard->ta, 0);
-                lv_textarea_add_char(keyboard->ta, '-');
-                lv_textarea_set_cursor_pos(keyboard->ta, cur + 1);
+                lv_textarea_set_cursor_pos(lv_keyboard_get_textarea(obj), 0);
+                lv_textarea_add_char(lv_keyboard_get_textarea(obj), '-');
+                lv_textarea_set_cursor_pos(lv_keyboard_get_textarea(obj), cur + 1);
             }
         }
         else {
-            lv_textarea_add_text(keyboard->ta, txt);
+            lv_textarea_add_text(lv_keyboard_get_textarea(obj), txt);
         }
     }
     else if(code == LV_EVENT_LONG_PRESSED)
     {
         if(lv_strcmp(txt, LV_SYMBOL_BACKSPACE) == 0)
-            lv_textarea_set_text(keyboard->ta, "");
+            lv_textarea_set_text(lv_keyboard_get_textarea(obj), "");
     }
 }
 

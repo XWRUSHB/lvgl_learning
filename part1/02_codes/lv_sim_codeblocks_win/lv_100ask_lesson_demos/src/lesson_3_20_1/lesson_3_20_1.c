@@ -138,7 +138,7 @@ void lesson_3_20_1(void)
     lv_obj_add_flag(table, LV_OBJ_FLAG_SEND_DRAW_TASK_EVENTS);
 #elif 0 // 3_20_4
     lv_obj_t * table = lv_table_create(lv_screen_active());
-    
+
     /*Fill the first column*/
     lv_table_set_cell_value(table, 0, 0, "Name");
     lv_table_set_cell_value(table, 1, 0, "Apple");
@@ -167,7 +167,7 @@ void lesson_3_20_1(void)
 
 #elif 0 // 3_20_5
     lv_obj_t * table = lv_table_create(lv_screen_active());
-    
+
     /*Fill the first column*/
     lv_table_set_cell_value(table, 0, 0, "Name");
     lv_table_set_cell_value(table, 1, 0, "Apple");
@@ -197,7 +197,7 @@ void lesson_3_20_1(void)
 
 #elif 0 // 3_20_6
     lv_obj_t * table = lv_table_create(lv_screen_active());
-    
+
     /*Fill the first column*/
     lv_table_set_cell_value(table, 0, 0, "Name");
     lv_table_set_cell_value(table, 1, 0, "Apple");
@@ -221,7 +221,7 @@ void lesson_3_20_1(void)
     lv_obj_set_align(table, LV_ALIGN_TOP_MID);
 
     lv_obj_add_event_cb(table, table_draw_event_cb_3_20_5, LV_EVENT_DRAW_TASK_ADDED, NULL);
-    
+
 
     lv_obj_add_flag(table, LV_OBJ_FLAG_SEND_DRAW_TASK_EVENTS);
 
@@ -250,7 +250,7 @@ static void table_event_handler_3_20_1(lv_event_t * e)
     uint32_t col;
 
     lv_table_get_selected_cell(table, &row, &col);
-    
+
     LV_LOG_USER("%s", lv_table_get_cell_value(table, row, col));
 }
 
@@ -258,7 +258,9 @@ static void table_event_handler_3_20_1(lv_event_t * e)
 static void table_draw_event_cb_3_20_3(lv_event_t * e)
 {
     lv_draw_task_t * draw_task = lv_event_get_draw_task(e);
-    lv_draw_dsc_base_t * base_dsc = draw_task->draw_dsc;
+    //lv_draw_dsc_base_t * base_dsc = draw_task->draw_dsc;
+    lv_draw_dsc_base_t * base_dsc = lv_draw_task_get_draw_dsc(draw_task); // 后续版本使用这种写法
+
     /*If the cells are drawn...*/
     if(base_dsc->part == LV_PART_ITEMS) {
         uint32_t row = base_dsc->id1;
@@ -295,7 +297,8 @@ static void table_draw_event_cb_3_20_3(lv_event_t * e)
 static void table_update_timer_3_20_4(lv_timer_t * timer)
 {
     /*Use the user_data*/
-    lv_obj_t * table = timer->user_data;
+    //lv_obj_t *table = (lv_obj_t *)timer->user_data;
+    lv_obj_t *table = (lv_obj_t *)lv_timer_get_user_data(timer); // 后续的新版本使用这种写法
 
     uint8_t str_buf[32];
     uint32_t value = lv_rand(10, 100);
@@ -311,20 +314,20 @@ static void change_event_cb_3_20_5(lv_event_t * e)
 #if 1
     lv_obj_t * table = lv_event_get_target(e);
     lv_obj_t * ta = lv_event_get_user_data(e);
-    
+
     lv_table_get_selected_cell(table, &g_row_3_20_5, &g_col_3_20_5);
     bool chk = lv_table_has_cell_ctrl(table, g_row_3_20_5, g_col_3_20_5, LV_TABLE_CELL_CTRL_CUSTOM_1);
     if(chk) lv_table_clear_cell_ctrl(table, g_row_3_20_5, g_col_3_20_5, LV_TABLE_CELL_CTRL_CUSTOM_1);
     else lv_table_add_cell_ctrl(table, g_row_3_20_5, g_col_3_20_5, LV_TABLE_CELL_CTRL_CUSTOM_1);
 
-#else 
+#else
     // 上面的代码有逻辑问题，这里的代码是优化参考
     static uint32_t last_row = 0;
     static uint32_t last_col = 0;
 
     lv_obj_t * table = lv_event_get_target(e);
     lv_obj_t * ta = lv_event_get_user_data(e);
-    
+
     lv_table_get_selected_cell(table, &g_row_3_20_5, &g_col_3_20_5);
     if(g_row_3_20_5 == last_row && g_col_3_20_5 == last_col) return;
 
@@ -347,7 +350,8 @@ static void table_draw_event_cb_3_20_5(lv_event_t * e)
     lv_obj_t * table = lv_event_get_target(e);
 
     lv_draw_task_t * draw_task = lv_event_get_draw_task(e);
-    lv_draw_dsc_base_t * base_dsc = draw_task->draw_dsc;
+    //lv_draw_dsc_base_t * base_dsc = draw_task->draw_dsc;
+    lv_draw_dsc_base_t * base_dsc = lv_draw_task_get_draw_dsc(draw_task); // 新版本使用这种写法
     /*If the cells are drawn...*/
     if(base_dsc->part == LV_PART_ITEMS) {
         uint32_t row = base_dsc->id1;
@@ -365,7 +369,7 @@ static void table_draw_event_cb_3_20_5(lv_event_t * e)
                 fill_draw_dsc->color = lv_color_hex(0xff0000);
                 fill_draw_dsc->opa = LV_OPA_COVER;
             }
-        } 
+        }
     }
 }
 
@@ -374,7 +378,7 @@ static void ta_event_cb_3_20_6(lv_event_t * e)
 {
     lv_obj_t * ta = lv_event_get_target(e);
     lv_obj_t * table = lv_event_get_user_data(e);
-    
+
     printf("%d, %d, %s\n", g_row_3_20_5, g_col_3_20_5, lv_textarea_get_text(ta));
     lv_table_set_cell_value(table, g_row_3_20_5, g_col_3_20_5, lv_textarea_get_text(ta));
 }

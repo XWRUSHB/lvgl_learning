@@ -14,7 +14,7 @@
  *
  * Copyright (C) 2008-2024 深圳百问网科技有限公司<https://www.100ask.net/>
  * All rights reserved
- * 
+ *
  * 代码配套的视频教程：
  *      B站：   https://www.bilibili.com/video/BV1WE421K75k
  *      百问网：https://fnwcn.xetslk.com/s/39njGj
@@ -23,7 +23,7 @@
  * 本程序遵循MIT协议, 请遵循协议！
  * 免责声明: 百问网编写的文档, 仅供学员学习使用, 可以转发或引用(请保留作者信息),禁止用于商业用途！
  * 免责声明: 百问网编写的程序, 仅供学习参考，假如被用于商业用途, 但百问网不承担任何后果！
- * 
+ *
  * 百问网学习平台   : https://www.100ask.net
  * 百问网交流社区   : https://forums.100ask.net
  * 百问网官方B站    : https://space.bilibili.com/275908810
@@ -85,7 +85,7 @@ void lesson_3_7_1(void)
                                       "6", "7", "8", "9", "0", "\n",
                                       "Action1", "Action2", ""
                                      };
-    const lv_buttonmatrix_ctrl_t ctrl_map[] = {LV_BUTTONMATRIX_CTRL_HIDDEN, _LV_BUTTONMATRIX_CTRL_RESERVED_3, LV_BUTTONMATRIX_CTRL_HIDDEN};                        
+    const lv_buttonmatrix_ctrl_t ctrl_map[] = {LV_BUTTONMATRIX_CTRL_HIDDEN, _LV_BUTTONMATRIX_CTRL_RESERVED_3, LV_BUTTONMATRIX_CTRL_HIDDEN};
 
     lv_obj_t * btnm = lv_buttonmatrix_create(lv_screen_active());
     lv_obj_set_size(btnm, 400, 200);
@@ -159,7 +159,7 @@ void lesson_3_7_1(void)
         label = lv_label_create(btn);
         lv_label_set_text_fmt(label, "Button%d", i);
         lv_obj_center(label);
-        
+
         lv_obj_update_layout(btn);
         w = lv_obj_get_width(btn);
         h = lv_obj_get_height(btn);
@@ -223,7 +223,8 @@ static void event_cb_3_7_3(lv_event_t * e)
 {
     lv_obj_t * obj = lv_event_get_target(e);
     lv_draw_task_t * draw_task = lv_event_get_draw_task(e);
-    lv_draw_dsc_base_t * base_dsc = draw_task->draw_dsc;
+    //lv_draw_dsc_base_t * base_dsc = draw_task->draw_dsc;
+    lv_draw_dsc_base_t * base_dsc = lv_draw_task_get_draw_dsc(draw_task); // 新版本使用这种写法
 
     /*When the button matrix draws the buttons...*/
     if(base_dsc->part == LV_PART_ITEMS) {
@@ -255,11 +256,12 @@ static void event_cb_3_7_3(lv_event_t * e)
 static void btn_timer_cb_3_7_5(lv_timer_t * timer)
 {
     /*Use the user_data*/
-    lv_obj_t * cont = timer->user_data;
+    //lv_obj_t *cont = (lv_obj_t *)timer->user_data;
+    lv_obj_t *cont = (lv_obj_t *)lv_timer_get_user_data(timer); // 后续的新版本使用这种写法
 
     uint32_t lamp_state = 0;
     lv_obj_t * child = NULL;
-    
+
     for(int i = 0; i < 9; i++)
     {
         child = lv_obj_get_child(cont, i);
@@ -274,7 +276,8 @@ static void btn_timer_cb_3_7_5(lv_timer_t * timer)
 // 3-7-6
 static void btnm_timer_cb_3_7_6(lv_timer_t * timer)
 {
-    lv_obj_t * btnm = timer->user_data;
+    //lv_obj_t *btnm = (lv_obj_t *)timer->user_data;
+    lv_obj_t *btnm = (lv_obj_t *)lv_timer_get_user_data(timer); // 后续的新版本使用这种写法
 
     /*Use the user_data*/
     for(int i = 0; i < 9; i++)
@@ -289,7 +292,8 @@ static void event_cb_3_7_6(lv_event_t * e)
 {
     lv_obj_t * obj = lv_event_get_target(e);
     lv_draw_task_t * draw_task = lv_event_get_draw_task(e);
-    lv_draw_dsc_base_t * base_dsc = draw_task->draw_dsc;
+    //lv_draw_dsc_base_t * base_dsc = draw_task->draw_dsc;
+    lv_draw_dsc_base_t * base_dsc = lv_draw_task_get_draw_dsc(draw_task); // 新版本使用这种写法
 
     /*When the button matrix draws the buttons...*/
     if(base_dsc->part == LV_PART_ITEMS) {

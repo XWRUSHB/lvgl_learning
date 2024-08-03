@@ -149,7 +149,7 @@ void lesson_3_11_1(void)
 
     lv_timer_create(sin_timer_3_11_3, 10, line);
 #elif 0 // 3_11_4
-    
+
     lv_style_init(&style_line_3_11_4);
     lv_style_set_line_width(&style_line_3_11_4, 8);
     lv_style_set_line_color(&style_line_3_11_4, lv_palette_main(LV_PALETTE_BLUE));
@@ -180,10 +180,11 @@ static void event_handler_3_11_2(lv_event_t *e)
 
 /* 通过sin()函数用角度计算出每个点的值 */
 // 参考链接：https://juejin.cn/post/6966760481528905764
-static void sin_timer_3_11_3(lv_timer_t *timer)
+static void sin_timer_3_11_3(lv_timer_t * timer)
 {
     /*Use the user_data*/
-    lv_obj_t *line = timer->user_data;
+    //lv_obj_t *line = (lv_obj_t *)timer->user_data;
+    lv_obj_t *line = (lv_obj_t *)lv_timer_get_user_data(timer); // 后续的新版本使用这种写法
     static uint16_t i = 0;
     uint16_t j = 0;
     float hd = 0.0; // 弧度
