@@ -90,6 +90,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_3_19_1();        // 微调框控件(lv_spinbox)的用法
     //lesson_3_20_1();        // 表格控件(lv_table)的用法
     //lesson_3_21_1();        // 标尺控件lv_scale的用法
+    //lesson_3_22_1();        // 图表控件(lv_chart)的用法
 
     while(1) {
         /* Periodically call the lv_task handler.
