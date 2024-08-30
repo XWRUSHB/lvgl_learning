@@ -109,9 +109,9 @@ void lesson_3_23_1(void)
     //lv_calendar_header_arrow_create(calendar);
 
 
-    lv_obj_add_event_cb(calendar, event_handler_3_23_1, LV_EVENT_VALUE_CHANGED, NULL);
-    lv_calendar_set_chinese_mode(calendar, true);
-    lv_obj_set_style_text_font(calendar, &lv_font_simsun_14_cjk, LV_PART_MAIN);
+    //lv_obj_add_event_cb(calendar, event_handler_3_23_1, LV_EVENT_VALUE_CHANGED, NULL);
+    //lv_calendar_set_chinese_mode(calendar, true);
+    //lv_obj_set_style_text_font(calendar, &lv_font_simsun_14_cjk, LV_PART_MAIN);
 
 #elif 1 // 3_23_3
     lv_obj_t  * calendar = lv_calendar_create(lv_screen_active());
@@ -192,7 +192,7 @@ static void calendar_btnm_draw_task_added_event_cb_3_23_3(lv_event_t * e)
             if(border_draw_dsc) border_draw_dsc->color = lv_color_hex(0xff0000);
             //if(fill_draw_dsc) fill_draw_dsc->opa = LV_OPA_40;
             if(fill_draw_dsc) fill_draw_dsc->color = lv_color_hex(0xfff000);
-            
+
         }
 
         if(lv_buttonmatrix_has_button_ctrl(calendar_btnm, base_dsc->id1, LV_CALENDAR_CTRL_TODAY))
