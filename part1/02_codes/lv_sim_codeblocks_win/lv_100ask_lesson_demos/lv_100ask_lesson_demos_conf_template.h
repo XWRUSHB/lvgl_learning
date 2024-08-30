@@ -54,6 +54,7 @@
 #define LV_USE_LESSON_DEMO_3_20_1     1     // 表格控件(lv_table)的用法
 #define LV_USE_LESSON_DEMO_3_21_1     1     // 标尺控件lv_scale的用法
 #define LV_USE_LESSON_DEMO_3_22_1     1     // 图表控件(lv_chart)的用法
+#define LV_USE_LESSON_DEMO_3_23_1     1     // 日历控件(lv_calendar)的用法
 
 
 #endif /*LV_100ASK_LESSON_DEMOS_CONF_H*/
