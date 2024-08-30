@@ -50,6 +50,9 @@
 			<Add directory="." />
 		</Compiler>
 		<Unit filename="favicon_100ask.ico" />
+		<Unit filename="lv_100ask_lesson_demos/assets/img_app_icon_about_us.c">
+			<Option compilerVar="CC" />
+		</Unit>
 		<Unit filename="lv_100ask_lesson_demos/lv_100ask_lesson_demos.h" />
 		<Unit filename="lv_100ask_lesson_demos/lv_100ask_lesson_demos_conf_template.h" />
 		<Unit filename="lv_100ask_lesson_demos/src/lesson_2_3_1/lesson_2_3_1.c">
@@ -143,6 +146,10 @@
 			<Option compilerVar="CC" />
 		</Unit>
 		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_23_1/lesson_3_23_1.h" />
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_24_1/lesson_3_24_1.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_24_1/lesson_3_24_1.h" />
 		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_2_1/lesson_3_2_1.c">
 			<Option compilerVar="CC" />
 		</Unit>
