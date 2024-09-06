@@ -150,6 +150,10 @@
 			<Option compilerVar="CC" />
 		</Unit>
 		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_24_1/lesson_3_24_1.h" />
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_25_1/lesson_3_25_1.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_25_1/lesson_3_25_1.h" />
 		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_2_1/lesson_3_2_1.c">
 			<Option compilerVar="CC" />
 		</Unit>
