@@ -57,6 +57,8 @@
 #define LV_USE_LESSON_DEMO_3_23_1     1     // 日历控件(lv_calendar)的用法
 #define LV_USE_LESSON_DEMO_3_24_1     1     // 图像控件(lv_img)的用法
 #define LV_USE_LESSON_DEMO_3_25_1     1     // 图像按钮控件(lv_imagebutton)的用法
+#define LV_USE_LESSON_DEMO_3_26_1     1     // 动画图像控件(lv_animimg)用法
+#define LV_USE_LESSON_DEMO_3_27_1     1     // 画布控件(lv_canvas)的用法
 
 
 

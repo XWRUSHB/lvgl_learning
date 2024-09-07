@@ -62,6 +62,8 @@ extern "C" {
 #include "src/lesson_3_23_1/lesson_3_23_1.h"
 #include "src/lesson_3_24_1/lesson_3_24_1.h"
 #include "src/lesson_3_25_1/lesson_3_25_1.h"
+#include "src/lesson_3_26_1/lesson_3_26_1.h"
+#include "src/lesson_3_27_1/lesson_3_27_1.h"
 
 
 
