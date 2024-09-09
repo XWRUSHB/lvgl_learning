@@ -97,6 +97,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_3_25_1();        // 图像按钮控件(lv_imagebutton)的用法
     //lesson_3_26_1();        // 动画图像控件(lv_animimg)用法
     //lesson_3_27_1();        // 画布控件(lv_canvas)的用法
+    //lesson_3_28_1();        // 选项卡控件(lv_tabview)的用法
 
     while(1) {
         /* Periodically call the lv_task handler.
