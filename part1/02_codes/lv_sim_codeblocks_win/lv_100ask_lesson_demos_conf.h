@@ -60,6 +60,7 @@
 #define LV_USE_LESSON_DEMO_3_26_1     1     // 动画图像控件(lv_animimg)用法
 #define LV_USE_LESSON_DEMO_3_27_1     1     // 画布控件(lv_canvas)的用法
 #define LV_USE_LESSON_DEMO_3_28_1     1     // 选项卡控件(lv_tabview)的用法
+#define LV_USE_LESSON_DEMO_3_29_1     1     // 平铺视图控件(lv_tileview)的用法
 
 
 #endif /*LV_100ASK_LESSON_DEMOS_CONF_H*/
