@@ -222,7 +222,7 @@ void lesson_3_28_1(void)
 
     tabview = lv_tabview_create(lv_screen_active());
 
-    lv_tabview_set_tab_bar_position(tabview, LV_DIR_LEFT);
+    //lv_tabview_set_tab_bar_position(tabview, LV_DIR_LEFT);
 
     /*Add 3 tabs (the tabs are page (lv_page) and can be scrolled*/
     lv_obj_t * tab1 = lv_tabview_add_tab(tabview, "Tab 1");
@@ -268,20 +268,22 @@ static void scroll_begin_event_3_28_5(lv_event_t * e)
         lv_point_t p;
         lv_obj_get_scroll_end(cont, &p);
 
-        if((lv_obj_get_style_flex_flow(lv_tabview_get_tab_bar(tv), 0) != LV_FLEX_FLOW_COLUMN) ||\
-           (lv_obj_get_style_flex_flow(lv_tabview_get_tab_bar(tv), 0) != LV_FLEX_FLOW_COLUMN_REVERSE)) {
-            s = lv_obj_get_scroll_x(cont);
-
-            printf("s: %d\n", s);
-
-            if(s < 0) tb_index = lv_tabview_get_tab_count(tv) - 1;
-            if((tb_index == (lv_tabview_get_tab_count(tv) - 1)) && (s > p.x)) tb_index = 0;
-        }
-        else {
+        // 注意这里的写法，与视频中编写的的不一样！
+        if((lv_obj_get_style_flex_flow(lv_tabview_get_tab_bar(tv), 0) == LV_FLEX_FLOW_COLUMN) ||\
+           (lv_obj_get_style_flex_flow(lv_tabview_get_tab_bar(tv), 0) == LV_FLEX_FLOW_COLUMN_REVERSE)) {
+            
             s = lv_obj_get_scroll_y(cont);
-
+            //printf("s: %d\n", s);
             if(s < 0) tb_index = lv_tabview_get_tab_count(tv) - 1;
             if((tb_index == (lv_tabview_get_tab_count(tv) - 1)) && (s > p.y)) tb_index = 0;
+        }
+        else {
+
+            s = lv_obj_get_scroll_x(cont);
+            //printf("s: %d\n", s);
+            if(s < 0) tb_index = lv_tabview_get_tab_count(tv) - 1;
+            if((tb_index == (lv_tabview_get_tab_count(tv) - 1)) && (s > p.x)) tb_index = 0;
+            
         }
 
         bool new_tab = false;
