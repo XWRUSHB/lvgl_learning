@@ -62,6 +62,7 @@
 #define LV_USE_LESSON_DEMO_3_28_1     1     // 选项卡控件(lv_tabview)的用法
 #define LV_USE_LESSON_DEMO_3_29_1     1     // 平铺视图控件(lv_tileview)的用法
 #define LV_USE_LESSON_DEMO_3_30_1     1     // 菜单控件(lv_menu)的用法
+#define LV_USE_LESSON_DEMO_3_31_1     1     // 窗口控件(lv_win)的用法
 
 
 #endif /*LV_100ASK_LESSON_DEMOS_CONF_H*/
