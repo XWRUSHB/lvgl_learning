@@ -101,6 +101,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_3_29_1();        // 平铺视图控件(lv_tileview)的用法
     //lesson_3_30_1();        // 菜单控件(lv_menu)的用法
     //lesson_3_31_1();        // 窗口控件(lv_win)的用法
+    //lesson_3_32_1();        // Lottie控件(lv_lottie)的用法
 
 
     while(1) {

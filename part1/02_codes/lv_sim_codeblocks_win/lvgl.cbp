@@ -182,6 +182,13 @@
 			<Option compilerVar="CC" />
 		</Unit>
 		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_31_1/lesson_3_31_1.h" />
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_32_1/lesson_3_32_1.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_32_1/lesson_3_32_1.h" />
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_32_1/my_example_lottie_approve.c">
+			<Option compilerVar="CC" />
+		</Unit>
 		<Unit filename="lv_100ask_lesson_demos/src/lesson_3_3_1/lesson_3_3_1.c">
 			<Option compilerVar="CC" />
 		</Unit>
