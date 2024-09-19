@@ -70,7 +70,7 @@
  **********************/
 void lesson_3_32_1(void)
 {
-#if 1 // 3_32_1
+#if 0 // 3_32_1
     extern const uint8_t lv_example_lottie_approve[];
     extern const size_t lv_example_lottie_approve_size;
 
