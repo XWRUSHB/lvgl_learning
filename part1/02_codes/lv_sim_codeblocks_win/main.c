@@ -70,6 +70,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_2_7_1();         // 基础对象的样式(styles)
     //lesson_2_8_1();         // 基础对象的事件(events)、事件冒泡
     //lesson_2_9_1();         // LVGL的定时器(lv_timer)-入门
+
     //lesson_3_1_1();         // 标签控件(lv_label)的用法
     //lesson_3_2_1();         // 按钮控件(lv_button)的用法
     //lesson_3_3_1();         // 进度条控件(lv_bar)的用法
@@ -102,6 +103,8 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_3_30_1();        // 菜单控件(lv_menu)的用法
     //lesson_3_31_1();        // 窗口控件(lv_win)的用法
     //lesson_3_32_1();        // Lottie控件(lv_lottie)的用法
+
+    //lesson_4_1();           // Flex（弹性）布局的用法
 
 
     while(1) {
