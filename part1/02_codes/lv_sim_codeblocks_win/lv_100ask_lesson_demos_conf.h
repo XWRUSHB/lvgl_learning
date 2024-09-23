@@ -65,6 +65,7 @@
 #define LV_USE_LESSON_DEMO_3_31_1     1     // 窗口控件(lv_win)的用法
 #define LV_USE_LESSON_DEMO_3_32_1     1     // Lottie控件(lv_lottie)的用法
 #define LV_USE_LESSON_DEMO_4_1        1     // Flex（弹性）布局的用法
+#define LV_USE_LESSON_DEMO_4_2        1     // Grid（弹性）布局的用法
 
 
 #endif /*LV_100ASK_LESSON_DEMOS_CONF_H*/

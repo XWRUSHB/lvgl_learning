@@ -105,6 +105,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_3_32_1();        // Lottie控件(lv_lottie)的用法
 
     //lesson_4_1();           // Flex（弹性）布局的用法
+    //lesson_4_2();           // Grid（弹性）布局的用法
 
 
     while(1) {
