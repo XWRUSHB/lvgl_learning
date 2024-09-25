@@ -72,6 +72,7 @@ extern "C" {
 #include "src/lesson_4_1/lesson_4_1.h"
 #include "src/lesson_4_2/lesson_4_2.h"
 #include "src/lesson_4_3/lesson_4_3.h"
+#include "src/lesson_5_1/lesson_5_1.h"
 
 
 

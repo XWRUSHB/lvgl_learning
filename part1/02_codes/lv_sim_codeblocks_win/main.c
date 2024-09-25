@@ -108,6 +108,8 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_4_2();           // Grid（弹性）布局的用法
     //lesson_4_3();           // Flex（弹性）和Grid（网格）布局的区别
 
+    //lesson_5_1();           // LVGL文件系统模块的用法
+
 
     while(1) {
         /* Periodically call the lv_task handler.
