@@ -76,7 +76,7 @@
  **********************/
 void lesson_5_2(void)
 {
-#if 1 // 5_2_1
+#if 0 // 5_2_1
 	lv_obj_t * img;
 
 	lv_obj_set_flex_flow(lv_screen_active(), LV_FLEX_FLOW_ROW);
