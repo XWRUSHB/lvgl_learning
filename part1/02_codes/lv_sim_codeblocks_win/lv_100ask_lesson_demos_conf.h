@@ -69,6 +69,7 @@
 #define LV_USE_LESSON_DEMO_4_3        1     // Flex（弹性）和Grid（网格）布局的区别
 #define LV_USE_LESSON_DEMO_5_1        1     // LVGL文件系统模块的用法
 #define LV_USE_LESSON_DEMO_5_2        1     // 通过LVGL文件系统模块的显示图片文件
+#define LV_USE_LESSON_DEMO_5_3        1     // FreeType控件（lv_freetype）的用法
 
 
 #endif /*LV_100ASK_LESSON_DEMOS_CONF_H*/
