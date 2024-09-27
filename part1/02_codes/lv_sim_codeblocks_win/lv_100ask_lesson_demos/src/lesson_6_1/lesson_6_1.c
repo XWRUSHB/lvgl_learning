@@ -41,7 +41,7 @@
  *********************/
 #include "../../lv_100ask_lesson_demos.h"
 
-#if LV_USE_LESSON_DEMO_6_1
+#if LV_USE_LESSON_DEMO_6_1 && LV_USE_FILE_EXPLORER
 
 #include "lesson_6_1.h"
 

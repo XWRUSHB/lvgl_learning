@@ -73,6 +73,7 @@
 #define LV_USE_LESSON_DEMO_5_4        1     // 二维码控件(lv_qrcode)的用法
 #define LV_USE_LESSON_DEMO_5_5        1     // 条形码控件(lv_barcode)的用法
 #define LV_USE_LESSON_DEMO_6_1        1     // 文件资源管理器控件（lv_file_explorer）的用法
+#define LV_USE_LESSON_DEMO_6_2        1     // 拼音输入法控件（lv_ime_pinyin）的用法
 
 
 
