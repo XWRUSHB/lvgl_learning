@@ -113,6 +113,8 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_5_3();           // FreeType控件（lv_freetype）的用法
     //lesson_5_4();           // 二维码控件(lv_qrcode)的用法
     //lesson_5_5();           // 条形码控件(lv_barcode)的用法
+    
+    //lesson_6_1();           // 文件资源管理器控件（lv_file_explorer）的用法
 
     while(1) {
         /* Periodically call the lv_task handler.
