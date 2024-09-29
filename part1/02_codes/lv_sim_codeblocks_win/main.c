@@ -118,7 +118,9 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_6_2();           // 拼音输入法控件（lv_ime_pinyin）的用法
     //lesson_6_3();           // 快照控件（lv_snapshot）的用法
     //lesson_6_4();           // Monkey测试（压力测试）的用法
-    
+
+    //lesson_7_1();           // 更进一步理解LVGL的定时器
+
 
 
     while(1) {
