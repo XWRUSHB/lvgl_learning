@@ -75,6 +75,7 @@
 #define LV_USE_LESSON_DEMO_6_1        1     // 文件资源管理器控件（lv_file_explorer）的用法
 #define LV_USE_LESSON_DEMO_6_2        1     // 拼音输入法控件（lv_ime_pinyin）的用法
 #define LV_USE_LESSON_DEMO_6_3        1     // 快照控件（lv_snapshot）的用法
+#define LV_USE_LESSON_DEMO_6_4        1     // Monkey测试（压力测试）的用法
 
 
 
