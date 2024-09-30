@@ -77,6 +77,9 @@
 #define LV_USE_LESSON_DEMO_6_3        1     // 快照控件（lv_snapshot）的用法
 #define LV_USE_LESSON_DEMO_6_4        1     // Monkey测试（压力测试）的用法
 #define LV_USE_LESSON_DEMO_7_1        1     // 更进一步理解LVGL的定时器
+#define LV_USE_LESSON_DEMO_7_2        1     // 动画的用法
+#define LV_USE_LESSON_DEMO_7_3        1     // 动画时间线的用法
+#define LV_USE_LESSON_DEMO_7_4        1     // 动画的本质是定时器处理
 
 
 #endif /*LV_100ASK_LESSON_DEMOS_CONF_H*/

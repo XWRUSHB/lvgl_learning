@@ -120,6 +120,9 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_6_4();           // Monkey测试（压力测试）的用法
 
     //lesson_7_1();           // 更进一步理解LVGL的定时器
+    //lesson_7_2();           // 动画的用法
+    //lesson_7_3();           // 动画时间线的用法
+    //lesson_7_4();           // 动画的本质是定时器处理
 
 
 
