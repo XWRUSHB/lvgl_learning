@@ -73,7 +73,7 @@ void lesson_7_1(void)
 {
 #if 1 // 7_1
     // 无代码，分析课
-    lv_timer_t * timer = lv_timer_create(my_timer, 500, NULL);
+    //lv_timer_t * timer = lv_timer_create(my_timer, 500, NULL);
 
 #endif
 }
