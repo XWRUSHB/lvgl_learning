@@ -80,7 +80,7 @@ void lesson_7_5(void)
     lv_display_create
     lv_theme_default_init
     	theme->base.apply_cb = theme_apply;
-		style_init
+		style_init  // 在 lv_conf.h 中裁剪掉不需要的控件或者使用不同的主题可以节省资源，也会影响这里的初始化
     ///////////////////////////////////////
     怎么使用主题
     lv_xxx_create
