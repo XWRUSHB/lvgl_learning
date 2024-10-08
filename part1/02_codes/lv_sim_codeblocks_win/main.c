@@ -123,6 +123,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_7_2();           // 动画的用法
     //lesson_7_3();           // 动画时间线的用法
     //lesson_7_4();           // 动画的本质是定时器处理
+    //lesson_7_5();           // 为什么创建出来的不同控件会不一样？
 
 
 
