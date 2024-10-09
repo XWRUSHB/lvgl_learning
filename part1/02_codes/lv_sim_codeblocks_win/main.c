@@ -128,6 +128,8 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_7_7();           // Windows HOOK拦截键盘输入模拟按键输入
 
     //lesson_8_1();           // 基于FontAwesome 添加新SYMBOLS
+    //lesson_8_2();           // 调试方法之LV_LOG
+    //lesson_8_3();           // 调试方法之LV_SYSMON(system monitor)
 
 
     while(1) {

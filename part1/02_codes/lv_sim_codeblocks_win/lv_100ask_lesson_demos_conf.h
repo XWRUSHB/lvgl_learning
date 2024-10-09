@@ -84,6 +84,8 @@
 #define LV_USE_LESSON_DEMO_7_6        1     // 物理按键代替触摸（鼠标模仿编码器）
 #define LV_USE_LESSON_DEMO_7_7        1     // Windows HOOK拦截键盘输入模拟按键输入
 #define LV_USE_LESSON_DEMO_8_1        1     // 基于FontAwesome 添加新SYMBOLS
+#define LV_USE_LESSON_DEMO_8_2        1     // 调试方法之LV_LOG
+#define LV_USE_LESSON_DEMO_8_3        1     // 调试方法之LV_SYSMON(system monitor)
 
 
 #endif /*LV_100ASK_LESSON_DEMOS_CONF_H*/

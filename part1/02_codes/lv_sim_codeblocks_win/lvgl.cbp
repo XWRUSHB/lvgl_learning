@@ -301,6 +301,14 @@
 			<Option compilerVar="CC" />
 		</Unit>
 		<Unit filename="lv_100ask_lesson_demos/src/lesson_8_1/lesson_8_1.h" />
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_8_2/lesson_8_2.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_8_2/lesson_8_2.h" />
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_8_3/lesson_8_3.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_8_3/lesson_8_3.h" />
 		<Unit filename="lv_100ask_lesson_demos/src/lv_100ask_lesson_demos.h" />
 		<Unit filename="lv_100ask_lesson_demos_conf.h" />
 		<Unit filename="lv_conf.h" />
