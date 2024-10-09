@@ -82,6 +82,7 @@
 #define LV_USE_LESSON_DEMO_7_4        1     // 动画的本质是定时器处理
 #define LV_USE_LESSON_DEMO_7_5        1     // 为什么创建出来的不同控件会不一样？
 #define LV_USE_LESSON_DEMO_7_6        1     // 物理按键代替触摸（鼠标模仿编码器）
+#define LV_USE_LESSON_DEMO_7_7        1     // Windows HOOK拦截键盘输入模拟按键输入
 
 
 
