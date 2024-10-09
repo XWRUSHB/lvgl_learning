@@ -41,7 +41,7 @@
  *********************/
 #include "../../lv_100ask_lesson_demos.h"
 
-#if LV_USE_LESSON_DEMO_5_3
+#if LV_USE_LESSON_DEMO_5_3 && LV_USE_FREETYPE
 
 #include "lesson_5_3.h"
 
@@ -76,7 +76,7 @@
  **********************/
 void lesson_5_3(void)
 {
-#if 0 // 5_3
+#if 1 // 5_3
     /*Create a font*/
 #if 0
     lv_font_t * font = lv_freetype_font_create(PATH_PREFIX "lvgl/examples/libs/freetype/Lato-Regular.ttf",

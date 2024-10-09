@@ -127,6 +127,8 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_7_6();           // 物理按键代替触摸（鼠标模仿编码器）
     //lesson_7_7();           // Windows HOOK拦截键盘输入模拟按键输入
 
+    //lesson_8_1();           // 基于FontAwesome 添加新SYMBOLS
+
 
     while(1) {
         /* Periodically call the lv_task handler.

@@ -53,6 +53,9 @@
 		<Unit filename="lv_100ask_lesson_demos/assets/img_app_icon_about_us.c">
 			<Option compilerVar="CC" />
 		</Unit>
+		<Unit filename="lv_100ask_lesson_demos/assets/lv_my_fa_30.c">
+			<Option compilerVar="CC" />
+		</Unit>
 		<Unit filename="lv_100ask_lesson_demos/lv_100ask_lesson_demos.h" />
 		<Unit filename="lv_100ask_lesson_demos/lv_100ask_lesson_demos_conf_template.h" />
 		<Unit filename="lv_100ask_lesson_demos/src/lesson_2_3_1/lesson_2_3_1.c">
@@ -293,6 +296,11 @@
 			<Option compilerVar="CC" />
 		</Unit>
 		<Unit filename="lv_100ask_lesson_demos/src/lesson_7_7/lesson_7_7.h" />
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_8_1/lesson_7_7.h" />
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_8_1/lesson_8_1.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="lv_100ask_lesson_demos/src/lesson_8_1/lesson_8_1.h" />
 		<Unit filename="lv_100ask_lesson_demos/src/lv_100ask_lesson_demos.h" />
 		<Unit filename="lv_100ask_lesson_demos_conf.h" />
 		<Unit filename="lv_conf.h" />
