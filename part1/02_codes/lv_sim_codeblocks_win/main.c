@@ -130,6 +130,9 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_8_1();           // 基于FontAwesome 添加新SYMBOLS
     //lesson_8_2();           // 调试方法之LV_LOG
     //lesson_8_3();           // 调试方法之LV_SYSMON(system monitor)
+    
+    //lesson_9_1();           // 移植适配 lv_lib_100ask
+    //lesson_9_2();           // 移植适配 lv_100ask_ui
 
 
     while(1) {

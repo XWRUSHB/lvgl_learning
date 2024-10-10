@@ -86,6 +86,8 @@
 #define LV_USE_LESSON_DEMO_8_1        1     // 基于FontAwesome 添加新SYMBOLS
 #define LV_USE_LESSON_DEMO_8_2        1     // 调试方法之LV_LOG
 #define LV_USE_LESSON_DEMO_8_3        1     // 调试方法之LV_SYSMON(system monitor)
+#define LV_USE_LESSON_DEMO_9_1        1     // 移植适配 lv_lib_100ask
+#define LV_USE_LESSON_DEMO_9_2        1     // 移植适配 lv_100ask_ui
 
 
 #endif /*LV_100ASK_LESSON_DEMOS_CONF_H*/

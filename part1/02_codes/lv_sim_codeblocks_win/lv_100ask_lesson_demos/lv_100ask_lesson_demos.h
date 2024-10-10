@@ -91,6 +91,8 @@ extern "C" {
 #include "src/lesson_8_1/lesson_8_1.h"
 #include "src/lesson_8_2/lesson_8_2.h"
 #include "src/lesson_8_3/lesson_8_3.h"
+#include "src/lesson_9_1/lesson_9_1.h"
+#include "src/lesson_9_2/lesson_9_2.h"
 
 
 
