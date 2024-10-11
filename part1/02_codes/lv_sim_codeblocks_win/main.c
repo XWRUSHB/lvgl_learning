@@ -134,6 +134,11 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_9_1();           // 移植适配 lv_lib_100ask
     //lesson_9_2();           // 移植适配 lv_100ask_ui
 
+    //lesson_10_1();           // LVGL的编码风格
+    //lesson_10_2();           // 如何阅读Changelog
+    //lesson_10_3();           // 如何阅读Roadmap
+    //lesson_10_4();           // 如何参与LVGL开发-为LVGL库做贡献
+
 
     while(1) {
         /* Periodically call the lv_task handler.

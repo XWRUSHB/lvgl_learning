@@ -93,6 +93,10 @@ extern "C" {
 #include "src/lesson_8_3/lesson_8_3.h"
 #include "src/lesson_9_1/lesson_9_1.h"
 #include "src/lesson_9_2/lesson_9_2.h"
+#include "src/lesson_10_1/lesson_10_1.h"
+#include "src/lesson_10_2/lesson_10_2.h"
+#include "src/lesson_10_3/lesson_10_3.h"
+#include "src/lesson_10_4/lesson_10_4.h"
 
 
 
