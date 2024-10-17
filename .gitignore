@@ -56,3 +56,7 @@ dkms.conf
 .vscode
 *.bak
 *.layout
+
+Debug/
+Release/
+*.launch
