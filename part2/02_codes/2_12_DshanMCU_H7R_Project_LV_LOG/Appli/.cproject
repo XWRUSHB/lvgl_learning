@@ -42,6 +42,7 @@
 									<listOptionValue builtIn="false" value="USE_HAL_DRIVER"/>
 									<listOptionValue builtIn="false" value="STM32H7R7xx"/>
 									<listOptionValue builtIn="false" value="UX_INCLUDE_USER_DEFINE_FILE"/>
+									<listOptionValue builtIn="false" value="LV_LVGL_H_INCLUDE_SIMPLE"/>
 								</option>
 								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.option.includepaths.741914714" name="Include paths (-I)" superClass="com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.option.includepaths" useByScannerDiscovery="false" valueType="includePath">
 									<listOptionValue builtIn="false" value="../Core/Inc"/>
@@ -56,7 +57,7 @@
 									<listOptionValue builtIn="false" value="../Middlewares_100ask/usbx/common/usbx_stm32_device_controllers"/>
 									<listOptionValue builtIn="false" value="../Middlewares_100ask/DshanMCU_H7R_Driver"/>
 									<listOptionValue builtIn="false" value="../Middlewares_100ask"/>
-									<listOptionValue builtIn="false" value="../Middlewares_100ask/lvgl"/>
+									<listOptionValue builtIn="false" value="../../../lvgl"/>
 								</option>
 								<inputType id="com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.input.c.1266442954" superClass="com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.input.c"/>
 							</tool>
@@ -86,6 +87,7 @@
 						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Core"/>
 						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Drivers"/>
 						<entry excluding="lvgl/src/draw/vg_lite|lvgl/src/draw/sdl|lvgl/src/draw/renesas|lvgl/src/draw/nxp|lvgl/src/drivers|lvgl/zephyr|lvgl/tests|lvgl/scripts|lvgl/examples|lvgl/env_support|lvgl/docs|lvgl/demos" flags="VALUE_WORKSPACE_PATH" kind="sourcePath" name="Middlewares_100ask"/>
+						<entry excluding="src/draw/vg_lite|src/draw/sdl|src/draw/renesas|src/draw/nxp|src/drivers|zephyr|tests|scripts|examples|env_support|docs|demos" flags="VALUE_WORKSPACE_PATH" kind="sourcePath" name="lvgl"/>
 					</sourceEntries>
 				</configuration>
 			</storageModule>
@@ -128,6 +130,7 @@
 									<listOptionValue builtIn="false" value="USE_HAL_DRIVER"/>
 									<listOptionValue builtIn="false" value="STM32H7R7xx"/>
 									<listOptionValue builtIn="false" value="UX_INCLUDE_USER_DEFINE_FILE"/>
+									<listOptionValue builtIn="false" value="LV_LVGL_H_INCLUDE_SIMPLE"/>
 								</option>
 								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.option.includepaths.406152365" name="Include paths (-I)" superClass="com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.option.includepaths" useByScannerDiscovery="false" valueType="includePath">
 									<listOptionValue builtIn="false" value="../Core/Inc"/>
@@ -142,7 +145,7 @@
 									<listOptionValue builtIn="false" value="../Middlewares_100ask/usbx/common/usbx_stm32_device_controllers"/>
 									<listOptionValue builtIn="false" value="../Middlewares_100ask/DshanMCU_H7R_Driver"/>
 									<listOptionValue builtIn="false" value="../Middlewares_100ask"/>
-									<listOptionValue builtIn="false" value="../Middlewares_100ask/lvgl"/>
+									<listOptionValue builtIn="false" value="../../../lvgl"/>
 								</option>
 								<inputType id="com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.input.c.763961222" superClass="com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.input.c"/>
 							</tool>
@@ -172,6 +175,7 @@
 						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Core"/>
 						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Drivers"/>
 						<entry excluding="lvgl/src/draw/vg_lite|lvgl/src/draw/sdl|lvgl/src/draw/renesas|lvgl/src/draw/nxp|lvgl/src/drivers|lvgl/zephyr|lvgl/tests|lvgl/scripts|lvgl/examples|lvgl/env_support|lvgl/docs|lvgl/demos" flags="VALUE_WORKSPACE_PATH" kind="sourcePath" name="Middlewares_100ask"/>
+						<entry excluding="src/draw/vg_lite|src/draw/sdl|src/draw/renesas|src/draw/nxp|src/drivers|zephyr|tests|scripts|examples|env_support|docs|demos" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="lvgl"/>
 					</sourceEntries>
 				</configuration>
 			</storageModule>
