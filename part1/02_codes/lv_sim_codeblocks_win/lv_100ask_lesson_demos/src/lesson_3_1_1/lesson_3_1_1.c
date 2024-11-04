@@ -74,7 +74,7 @@ static void my_timer1(lv_timer_t * timer);
  *   GLOBAL FUNCTIONS
  **********************/
 
-
+/* 注意：如果你的环境或者硬件无法显示中文，请阅读课件 《3-1-1_标签控件(lv_label)的用法.pdf》 『无法显示中文？』 小节 */
 void lesson_3_1_1(void)
 {
     //char * label_str = "100askkkkkk""11111111""222222222";
@@ -127,6 +127,8 @@ static void my_timer1(lv_timer_t * timer)
     lv_obj_t *label = (lv_obj_t *)lv_timer_get_user_data(timer);
     
     //lv_label_set_text(label, "80, 90%");
+
+    /* 注意：如果你的环境或者硬件无法显示中文，请阅读课件 《3-1-1_标签控件(lv_label)的用法.pdf》 『无法显示中文？』 小节 */
     //lv_label_set_text_fmt(label, "%d湿度:%d℃, 温度：%d%%", lv_rand(0, 9), lv_rand(20, 30), lv_rand(70, 80));
     //LV_LOG_USER("my_timer1 user_data: %d, idle: %d", *user_data, idle);
 }
