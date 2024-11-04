@@ -71,7 +71,9 @@ int main(void)
 {
 
   /* USER CODE BEGIN 1 */
-  //__enable_irq();	// SDRAM boot
+#ifdef USE_100ASK_SDRAM_RUN
+  __enable_irq();	// SDRAM boot
+#endif
 
   /* USER CODE END 1 */
 
