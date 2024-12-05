@@ -122,7 +122,6 @@ int main(void)
   MX_TIM4_Init();
   MX_TIM12_Init();
   MX_SDMMC1_SD_Init();
-
   /* USER CODE BEGIN 2 */
 
   /* USER CODE END 2 */

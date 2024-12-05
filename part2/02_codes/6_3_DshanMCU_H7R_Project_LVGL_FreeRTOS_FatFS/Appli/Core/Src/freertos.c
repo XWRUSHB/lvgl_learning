@@ -66,7 +66,7 @@
 osThreadId_t defaultTaskHandle;
 const osThreadAttr_t defaultTask_attributes = {
   .name = "defaultTask",
-  .stack_size = 1024 * 4,
+  .stack_size = 128 * 4,
   .priority = (osPriority_t) osPriorityNormal,
 };
 
@@ -113,7 +113,7 @@ static void lesson_3_1_1(void)
 
 	lv_label_set_text(label, "你好，百问网DshanMCUH7R，LVGL?");
 
-	/*如果不再�?要字体，则释放字�?*/
+	/*如果不再�??要字体，则释放字�??*/
 	//lv_binfont_destroy(my_font);
 }
 
