@@ -8,6 +8,9 @@
 
 - LVGL英文开发参考手册(LVGL官方)：[https://docs.lvgl.io](https://docs.lvgl.io)
 - LVGL中文开发参考手册(韦东山百问网)：[http://lvgl.100ask.net](http://lvgl.100ask.net)
+- 获取更多的LVGL视频教程：
+  - 淘宝：https://item.taobao.com/item.htm?id=765173717673
+  - 天猫：https://detail.tmall.com/item.htm?id=779667445604
 
 
 # 介绍(Introduction)
@@ -33,7 +36,6 @@
 
 
 建议学习顺序： 第一期 -> 按需学习第二、三期 -> 第四期
-
 
 # 技术交流
 
