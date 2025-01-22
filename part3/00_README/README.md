@@ -1,6 +1,6 @@
 # 视频教程
 
-试看部分：https://www.bilibili.com/video/BV1or421L75s
+试看部分：https://www.bilibili.com/video/BV1fDfbYqEyp
 
 完整教程请联系我们的淘宝客服：https://100ask.taobao.com
 

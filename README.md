@@ -6,6 +6,7 @@
 
 韦东山 [百问网](https://www.100ask.net) LVGL教程包括视频教程、文档教程，由韦东山 [百问网](https://www.100ask.net) 开发团队研发，资料源码全部开源(MIT License)，祝你学习愉快！
 
+- 视频教程地址：https://www.bilibili.com/video/BV1WE421K75k
 - LVGL英文开发参考手册(LVGL官方)：[https://docs.lvgl.io](https://docs.lvgl.io)
 - LVGL中文开发参考手册(韦东山百问网)：[http://lvgl.100ask.net](http://lvgl.100ask.net)
 - 获取更多的LVGL视频教程：
@@ -44,6 +45,7 @@
   - ①群： 724353371
   - ②群： 860278210
   - ③群： 774083288
+  - ④群：962138234
 - 微信交流群：添加微信： baiwenkeji_fae 验证备注：LVGL
 
 
