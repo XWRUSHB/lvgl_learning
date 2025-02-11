@@ -9,6 +9,8 @@
 
 #include "lv_100ask_lesson_demos/lv_100ask_lesson_demos.h"
 
+#include "lv_port_indev.h"
+
 #if LV_USE_WAYLAND
 #include "backends/interface.h"
 #endif
@@ -322,6 +324,8 @@ int main(int argc, char **argv)
     /* Initialize the configured backend SDL2, FBDEV, libDRM or wayland */
     lv_linux_disp_init();
 
+    lv_port_indev_init();
+
     /*Create a Demo*/
     lv_demo_widgets();
     //lv_demo_widgets_start_slideshow();
@@ -333,8 +337,9 @@ int main(int argc, char **argv)
     //LV_LOG("LV_LOG Test\n");
     //LV_LOG("STAGING_DIR: %s\n", getenv("STAGING_DIR"));
 
-    part3_lesson_3_6_4();
-    part3_lesson_3_6_5();
+    //part3_lesson_3_6_4();
+    //part3_lesson_3_6_5();
+
 
     //lv_100ask_lesson_demos(); // https://gitee.com/weidongshan/lvgl_100ask_course_v9/tree/master/part1/02_codes/lv_sim_codeblocks_win/lv_100ask_lesson_demos
 
