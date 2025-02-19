@@ -68,38 +68,38 @@
  *   GLOBAL FUNCTIONS
  **********************/
 
- static void linux_lesson_5_4(void)
- {
-	 // https://gitee.com/weidongshan/lvgl_100ask_course_v9/blob/master/part1/02_codes/lv_sim_codeblocks_win/lv_100ask_lesson_demos/src/lesson_5_3
- 
-	 /*Create a font*/
-	 lv_font_t * font = lv_freetype_font_create("./HarmonyOS_Sans_SC_Regular.ttf",
-	 //lv_font_t * font = lv_freetype_font_create("A:/mnt/UDISK/HarmonyOS_Sans_SC_Regular.ttf",
-		 LV_FREETYPE_FONT_RENDER_MODE_BITMAP,
-		 24,
-		 LV_FREETYPE_FONT_STYLE_NORMAL);
-	 if(!font) {
-	 LV_LOG_ERROR("freetype font create failed.");
-	 return;
-	 }
- 
-	 /*Create style with the new font*/
-	 static lv_style_t style;
-	 lv_style_init(&style);
-	 //lv_style_set_text_font(&style, &lv_font_montserrat_14);
-	 lv_style_set_text_font(&style, font);
-	 lv_style_set_text_align(&style, LV_TEXT_ALIGN_CENTER);
- 
-	 /*Create a label with the new style*/
-	 lv_obj_t * label = lv_label_create(lv_screen_active());
-	 lv_obj_add_style(label, &style, 0);
-	 lv_label_set_text(label, "你好（مرحبا）（こんにちは）\n，DshanMCU-H7R！\n"
-	 "Hello, LVGL!\n"
-	 "I'm a font created with FreeType");
-	 lv_obj_center(label);
- 
-	 //lv_freetype_font_delete(font);
- }
+void linux_lesson_5_4(void)
+{
+	// https://gitee.com/weidongshan/lvgl_100ask_course_v9/blob/master/part1/02_codes/lv_sim_codeblocks_win/lv_100ask_lesson_demos/src/lesson_5_3
+
+	/*Create a font*/
+	lv_font_t * font = lv_freetype_font_create("./HarmonyOS_Sans_SC_Regular.ttf",
+	//lv_font_t * font = lv_freetype_font_create("A:/mnt/UDISK/HarmonyOS_Sans_SC_Regular.ttf",
+		LV_FREETYPE_FONT_RENDER_MODE_BITMAP,
+		24,
+		LV_FREETYPE_FONT_STYLE_NORMAL);
+	if(!font) {
+	LV_LOG_ERROR("freetype font create failed.");
+	return;
+	}
+
+	/*Create style with the new font*/
+	static lv_style_t style;
+	lv_style_init(&style);
+	//lv_style_set_text_font(&style, &lv_font_montserrat_14);
+	lv_style_set_text_font(&style, font);
+	lv_style_set_text_align(&style, LV_TEXT_ALIGN_CENTER);
+
+	/*Create a label with the new style*/
+	lv_obj_t * label = lv_label_create(lv_screen_active());
+	lv_obj_add_style(label, &style, 0);
+	lv_label_set_text(label, "你好（مرحبا）（こんにちは）\n，DshanMCU-H7R！\n"
+	"Hello, LVGL!\n"
+	"I'm a font created with FreeType");
+	lv_obj_center(label);
+
+	//lv_freetype_font_delete(font);
+}
 
 /**********************
  *   STATIC FUNCTIONS
