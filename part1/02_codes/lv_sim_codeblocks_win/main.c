@@ -57,7 +57,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     /*Run the demo*/
     // 下面这三行是运行一个demo，第一行和后面两行的效果是一样的，只能同时去掉第一行或者后面两行，两者之一的注释
     // 后续学习的时候要确保下面这三行都被注释掉
-    lv_demo_widgets();
+    //lv_demo_widgets();
     //char * demo_str[] = {"widgets"};
     //lv_demos_create(demo_str, strlen((char * )demo_str));
 
@@ -130,7 +130,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_8_1();           // 基于FontAwesome 添加新SYMBOLS
     //lesson_8_2();           // 调试方法之LV_LOG
     //lesson_8_3();           // 调试方法之LV_SYSMON(system monitor)
-    
+
     //lesson_9_1();           // 移植适配 lv_lib_100ask
     //lesson_9_2();           // 移植适配 lv_100ask_ui
 
@@ -138,7 +138,18 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_10_2();           // 如何阅读Changelog
     //lesson_10_3();           // 如何阅读Roadmap
     //lesson_10_4();           // 如何参与LVGL开发-为LVGL库做贡献
+    /*lesson2——创建属于自己的组件，参考lesson_2_3_1*/
+    lv_obj_t * obj_lesson2;
+    lv_obj_t * label_lesson2;
 
+    obj_lesson2 = lv_obj_create(lv_screen_active());    /* 创建一个基础对象，父对象是当前活动屏幕 */
+    lv_obj_set_size(obj_lesson2, LV_PCT(10), LV_PCT(10));   /* 设置对象的大小为父对象的40%宽和20%高 */
+    lv_obj_align(obj_lesson2, LV_ALIGN_CENTER, 0, 0);   /* 将对象对齐到父对象的中心 */
+
+    /* 创建标签并设置文本 */
+    label_lesson2 = lv_label_create(obj_lesson2);   /* 在obj_lesson2上创建标签 */
+    lv_label_set_text(label_lesson2, "HELLO LVGL!"); /* 设置标签文本 */
+    lv_obj_center(label_lesson2);                   /* 将标签居中到父对象 */
 
     while(1) {
         /* Periodically call the lv_task handler.
