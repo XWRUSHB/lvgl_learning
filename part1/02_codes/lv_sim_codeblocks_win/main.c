@@ -12,10 +12,10 @@
 
 #include "lv_conf.h"
 #include "lvgl/lvgl.h"
-#include "lvgl/demos/lv_demos.h"
-#include "lvgl/examples/lv_examples.h"
+//#include "lvgl/demos/lv_demos.h"
+//#include "lvgl/examples/lv_examples.h"
 
-#include "lv_100ask_lesson_demos/lv_100ask_lesson_demos.h"
+//#include "lv_100ask_lesson_demos/lv_100ask_lesson_demos.h"
 
 /*********************
  *      DEFINES
@@ -57,7 +57,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     /*Run the demo*/
     // 下面这三行是运行一个demo，第一行和后面两行的效果是一样的，只能同时去掉第一行或者后面两行，两者之一的注释
     // 后续学习的时候要确保下面这三行都被注释掉
-    lv_demo_widgets();
+    //lv_demo_widgets();
     //char * demo_str[] = {"widgets"};
     //lv_demos_create(demo_str, strlen((char * )demo_str));
 
@@ -130,7 +130,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_8_1();           // 基于FontAwesome 添加新SYMBOLS
     //lesson_8_2();           // 调试方法之LV_LOG
     //lesson_8_3();           // 调试方法之LV_SYSMON(system monitor)
-    
+
     //lesson_9_1();           // 移植适配 lv_lib_100ask
     //lesson_9_2();           // 移植适配 lv_100ask_ui
 
