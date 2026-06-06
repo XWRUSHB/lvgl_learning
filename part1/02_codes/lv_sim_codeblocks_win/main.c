@@ -57,7 +57,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     /*Run the demo*/
     // 下面这三行是运行一个demo，第一行和后面两行的效果是一样的，只能同时去掉第一行或者后面两行，两者之一的注释
     // 后续学习的时候要确保下面这三行都被注释掉
-    lv_demo_widgets();
+    //lv_demo_widgets();
     //char * demo_str[] = {"widgets"};
     //lv_demos_create(demo_str, strlen((char * )demo_str));
 
@@ -130,7 +130,7 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_8_1();           // 基于FontAwesome 添加新SYMBOLS
     //lesson_8_2();           // 调试方法之LV_LOG
     //lesson_8_3();           // 调试方法之LV_SYSMON(system monitor)
-    
+
     //lesson_9_1();           // 移植适配 lv_lib_100ask
     //lesson_9_2();           // 移植适配 lv_100ask_ui
 
@@ -138,7 +138,40 @@ int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR szCmdLi
     //lesson_10_2();           // 如何阅读Changelog
     //lesson_10_3();           // 如何阅读Roadmap
     //lesson_10_4();           // 如何参与LVGL开发-为LVGL库做贡献
+    static lv_style_t style_1;
+    lv_style_init(&style_1);
+    lv_style_set_bg_color(&style_1, lv_color_hex(0x000000));
+    lv_style_set_text_color(&style_1, lv_color_hex(0xFFFFFF));
 
+    lv_obj_t * obj1 = lv_obj_create(lv_screen_active());
+    lv_obj_align(obj1, LV_ALIGN_CENTER, 0, 0);
+    lv_obj_set_style_outline_width(obj1, 10, 0);
+    lv_obj_set_style_border_width(obj1, 5, 0);
+    lv_obj_set_style_pad_all(obj1, 25, 0);
+
+    lv_obj_t * label = lv_label_create(obj1);
+    lv_label_set_text(label, "Hello, LVGL!");
+    lv_obj_align_to(label, obj1, LV_ALIGN_TOP_MID, 0, 0);
+
+    lv_obj_add_style(obj1, &style_1, LV_STATE_PRESSED | LV_STATE_FOCUSED);
+    lv_obj_add_style(label, &style_1, LV_STATE_PRESSED | LV_STATE_FOCUSED);
+
+    //lv_obj_add_style(obj1, &style_1, 0);
+    //lv_obj_add_style(label, &style_1, 0);
+    /* 添加事件处理来切换样式
+    lv_obj_add_event_cb(obj1, [](lv_event_t * e) {
+        lv_obj_t * obj = lv_event_get_target(e);
+        if(lv_obj_has_state(obj, LV_STATE_PRESSED)) {
+            lv_obj_add_state(obj, LV_STATE_PRESSED);
+        } else {
+            lv_obj_clear_state(obj, LV_STATE_PRESSED);
+        }
+    }, LV_EVENT_PRESSED, NULL);
+
+    lv_obj_add_event_cb(obj1, [](lv_event_t * e) {
+        lv_obj_t * obj = lv_event_get_target(e);
+        lv_obj_clear_state(obj, LV_STATE_PRESSED);
+    }, LV_EVENT_RELEASED, NULL);*/
 
     while(1) {
         /* Periodically call the lv_task handler.
